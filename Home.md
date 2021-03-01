@@ -1,4 +1,4 @@
-Welcome to the open source firmware TSDZ2-Smart-EBike-860C wiki!
+Welcome to the open source firmware TSDZ2-Smart-EBike-860C Color LCD wiki!
 
 
 Before using the software, please read the following instructions and the display wiki carefully:
