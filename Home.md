@@ -7,6 +7,8 @@ https://github.com/OpenSourceEBike/TSDZ2_wiki/wiki/Features-and-configurations-o
 
 This manual is a supplement only.
 
+**Important before flashing:
+if there is already an older version on the display, make a note of the Odometer value, so that it can be entered in the new version.**
 
 ## **Set assist mode**
 
